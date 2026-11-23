@@ -1,0 +1,34 @@
+# World Decision Log
+
+Chronological record of worldbuilding questions and the creator's answers. The
+current synthesized canon lives in [WORLD.md](WORLD.md); this log preserves the
+question context behind each decision.
+
+## 2026-11-22 — Session 1
+
+### Round 1
+
+| Question | Answer |
+|---|---|
+| How do the acoustic, analog electric, and digital eras relate in time? | **Coexisting, secretly linked.** They appear to be rival contemporary cultures; a central mystery reveals they are the same civilization's past, present, and future folded together. |
+| How do instrument-family planets (String/Drum Planet) combine with the eras? | **Family × era grid.** Each planet is an instrument family with acoustic, analog, and digital regions or epochs. |
+| What is the central conflict? | **Layered combination.** A surface Schism between the eras, with a deeper threat that the Schism exposes or feeds. |
+| What tone should the world have? | **Playful surface, mythic core.** Puns, warmth, and charm over a sincere, sometimes melancholic cosmic story. |
+
+### Round 2
+
+| Question | Answer |
+|---|---|
+| What folded past, present, and future into a single shared time? | **Rejected premise.** The eras are *three distinct, separate times* in the same solar system. The player travels between them to solve musical quests spanning all three timelines, similar to *The Legend of Zelda: Ocarina of Time*. **Supersedes** the round-1 "coexisting, secretly linked" answer. |
+| What is the deeper threat beneath the Schism? | **Silence + lost Song.** The primordial Song is lost; the Silence fills the space it left; restoring the Song is the only way to push the Silence back. |
+| Which era are Luthier Frett and Beatrice Styx from? | **Era-fluid.** Instruments change form across era boundaries (lute → electric guitar → synth) while each rhythm language stays the same. |
+| Who is the protagonist? | **The band is the lead.** Ensemble story, no single hero. |
+
+### Round 3
+
+| Question | Answer |
+|---|---|
+| How does the band travel between eras? | **A magical tour bus.** It also serves as a catalog of quests, adventures, and performances through merch, posters, and other collectibles. It first travels only between planets, then gains time travel through a story event. |
+| Is the era order linear, and where does the band start? | **Linear, start acoustic.** Acoustic past → analog → digital future; analog and digital are futures the band discovers. |
+| What is the Schism, now that the eras are separate times? | **Across time.** Each era rejected the one before it; the future forgot and disowned the past. |
+| How was the Song of the Stars lost? | **Silenced on purpose** by someone or something (antagonist or a well-meaning act gone wrong — not yet specified). |

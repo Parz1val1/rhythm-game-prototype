@@ -1,0 +1,129 @@
+# Song of the Stars — World Bible
+
+- **Status:** Working draft, built from structured Q&A with the creator
+- **Authority:** Canonical for setting, cosmology, cultures, story premise, and tone
+- **Scope:** Narrative and world design only. Combat mechanics remain governed by
+  [Combat System v1](../combat/COMBAT_SPEC_V1.md); world facts here may motivate
+  but never silently change combat rules.
+
+Entries are marked **Decided** (answered by the creator), **Working** (a
+direction chosen but details still open), or listed under
+[Open Questions](#open-questions). Do not promote an open question to fact
+without the creator's answer. A dated log of every answer, including superseded
+ones, lives in [decision-log.md](decision-log.md).
+
+## Elevator Pitch
+
+A sci-fi musical epic spanning time and space across a single solar system. The
+system's history is divided into three musical eras — **acoustic**, **analog
+electric**, and **digital electronic** — and the band travels between those
+times and between planets to solve musical quests that span all three timelines,
+in the spirit of *The Legend of Zelda: Ocarina of Time*'s past/future structure.
+Beneath it all, the system's primordial Song has been lost and the Silence is
+filling the space it left.
+
+## Tone — Decided
+
+**Playful surface, mythic core.** Puns, warm humor, and charming musical
+creatures on the surface (names like *Luthier Frett* and *Beatrice Styx* fit
+this register), carrying a sincere and sometimes melancholic cosmic story
+underneath. Humor should never undercut the core emotional beats; the mythic
+layer should be discoverable rather than front-loaded.
+
+## The Three Eras — Decided
+
+| Era | Musical identity |
+|---|---|
+| **Acoustic** | Instruments that make sound purely physically: strings, skins, wood, breath. |
+| **Analog Electric** | Instruments that shape sound through continuous electricity: electric guitars, amps, tape, analog synthesizers. |
+| **Digital** | Music created electronically: sequencers, samplers, synthesis, code. |
+
+**Relationship to time: three distinct, separate times in the same solar
+system.** The eras are not coexisting cultures; they are different periods of
+the same place. The band can travel between them, and major quests require
+acting across all three timelines — e.g. a change made in one era affects or
+unlocks something in another (Ocarina of Time-style cross-time puzzle design).
+
+**Order: linear and chronological. Decided.** Acoustic is the past, analog
+electric the middle, digital the future. **The band starts in the acoustic
+era**; the analog and digital eras are futures they discover.
+
+## The Tour Bus — Decided (concept), Working (details)
+
+The band travels aboard a **magical tour bus**.
+
+- **Interplanetary first.** Early in the game the bus only travels between
+  planets within the current era.
+- **Time travel later.** A story event unlocks the bus's ability to travel
+  between eras. What that event is remains open.
+- **The bus is the catalog.** The bus doubles as the player's record of quests,
+  adventures, and performances, expressed diegetically through **merch, posters,
+  and other collectibles** — e.g. a gig poster for each completed performance or
+  a shirt for a cleared tour stop. It is the band's hub, quest log, and trophy
+  room in one.
+
+## Planets — Decided (structure)
+
+**Instrument family × era grid.** Each planet is defined by an instrument family,
+and each planet exists in all three eras: the same world in its acoustic,
+analog, and digital time. Example: the **String Planet** has lutes and folk
+strings in the acoustic era, electric guitars and amp culture in the analog era,
+and synth strings or sampled textures in the digital era.
+
+Planets referenced in earlier material:
+
+- **String Planet** — Earlier vertical-slice planning placed a dusty crossroads
+  here with a ring-shaped horizon / planetary ring in the sky, warm wood-grain
+  folk aesthetic, crystalline string-formation caves, and a *String Warden* boss.
+  These are inherited ideas (best read as the acoustic-era String Planet), not
+  yet re-confirmed under the era grid.
+- **Drum Planet** — Home of the xylophone-backed ankylosaurus concept in
+  [enemy-design-ideas.md](../enemy-design-ideas.md).
+
+How many planets exist and which families they represent are open questions.
+
+## Central Conflict — Decided (structure), Working (specifics)
+
+**Layered conflict.**
+
+1. **Surface conflict — the Schism across time. Decided.** Each era rejected
+   the one before it: the analog era disowned its acoustic roots, and the
+   digital era forgot and disowned both. Time stopped listening to itself. The
+   band's cross-era quests reconnect the eras, which is also why they must
+   travel through time rather than only across space.
+2. **Deeper threat — the Silence and the lost Song. Decided.** A primordial
+   **Song of the Stars** once held the system together. It was **silenced on
+   purpose**; who silenced it and why is open. The **Silence** fills the space
+   the Song left, and restoring the Song is the only way to push it back.
+
+This layering fits the combat vision: encounters are acts of listening and
+reconciliation rather than violence, so every Jam is a small act against the
+Silence.
+
+## The Band — Decided
+
+**The band is the protagonist.** This is an ensemble story with no single hero;
+narrative weight is shared across party members.
+
+**Party members are era-fluid.** When the band crosses an era boundary, each
+member's instrument changes form to match the era (e.g. lute → electric guitar →
+synth), while that member's rhythm language — and therefore the player's hands —
+stays the same. Character identity persists across eras; instrument timbre and
+presentation change.
+
+Existing party members (personality and backstory not yet defined):
+
+- **Luthier Frett** — melodic string player, four-input rhythm language. Earlier
+  art notes: rural traveler carrying a worn lute.
+- **Beatrice Styx** — percussionist, two-input rhythm language.
+
+## Open Questions
+
+- What event unlocks the tour bus's time travel?
+- Who or what silenced the Song of the Stars, and why? How does the Schism
+  across time relate to that act?
+- What is the Silence, physically and narratively?
+- How many planets, and which instrument families?
+- How do people travel between planets within an era?
+- Who are Luthier and Beatrice, and how did the band form?
+- General name for wild musical creatures (shared with Combat System v1).
