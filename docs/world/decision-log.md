@@ -32,3 +32,12 @@ question context behind each decision.
 | Is the era order linear, and where does the band start? | **Linear, start acoustic.** Acoustic past → analog → digital future; analog and digital are futures the band discovers. |
 | What is the Schism, now that the eras are separate times? | **Across time.** Each era rejected the one before it; the future forgot and disowned the past. |
 | How was the Song of the Stars lost? | **Silenced on purpose** by someone or something (antagonist or a well-meaning act gone wrong — not yet specified). |
+
+### Round 4
+
+| Question | Answer |
+|---|---|
+| Who silenced the Song of the Stars, and why? | **The Silence itself.** An entity that wants stillness; it manipulated each era into disowning the one before, causing the Schism. |
+| What unlocks the tour bus's time travel? | **The first Song fragment.** Recovering or hearing a piece of the Song resonates with the bus and lets it "play" a different era. |
+| Why is the band touring at the start? | **Accidental band.** Strangers thrown together (e.g. by an encounter or inheriting the bus) who become a band over the story. |
+| How many instrument-family planets? | **Four, orchestral families:** Strings, Percussion, Winds/Brass, Keys/Voice — twelve world-states across three eras. |

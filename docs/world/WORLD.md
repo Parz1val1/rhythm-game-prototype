@@ -54,8 +54,11 @@ The band travels aboard a **magical tour bus**.
 
 - **Interplanetary first.** Early in the game the bus only travels between
   planets within the current era.
-- **Time travel later.** A story event unlocks the bus's ability to travel
-  between eras. What that event is remains open.
+- **Time travel later — the first Song fragment. Decided.** The band recovers
+  or hears a fragment of the silenced Song of the Stars. It resonates with the
+  bus and lets it "play" a different era, unlocking travel between times.
+  This implies the Song survives as fragments that can be found; whether
+  further fragments unlock further eras or bus abilities is open.
 - **The bus is the catalog.** The bus doubles as the player's record of quests,
   adventures, and performances, expressed diegetically through **merch, posters,
   and other collectibles** — e.g. a gig poster for each completed performance or
@@ -80,11 +83,22 @@ Planets referenced in earlier material:
 - **Drum Planet** — Home of the xylophone-backed ankylosaurus concept in
   [enemy-design-ideas.md](../enemy-design-ideas.md).
 
-How many planets exist and which families they represent are open questions.
+**Four planets, following orchestral families. Decided (working groupings).**
+
+| Planet family | Notes |
+|---|---|
+| **Strings** | The String Planet. |
+| **Percussion** | The Drum Planet. |
+| **Winds / Brass** | Breath-driven instruments. |
+| **Keys / Voice** | Keyboards and the human voice. |
+
+Four planets × three eras gives **twelve world-states**. The exact pairing within
+the last two groupings (e.g. whether Voice stands with Keys) and the planets'
+proper names are open.
 
 ## Central Conflict — Decided (structure), Working (specifics)
 
-**Layered conflict.**
+**Layered conflict, single root cause.**
 
 1. **Surface conflict — the Schism across time. Decided.** Each era rejected
    the one before it: the analog era disowned its acoustic roots, and the
@@ -93,8 +107,14 @@ How many planets exist and which families they represent are open questions.
    travel through time rather than only across space.
 2. **Deeper threat — the Silence and the lost Song. Decided.** A primordial
    **Song of the Stars** once held the system together. It was **silenced on
-   purpose**; who silenced it and why is open. The **Silence** fills the space
-   the Song left, and restoring the Song is the only way to push it back.
+   purpose by the Silence itself**: the Silence is an entity that wants
+   stillness. The Silence fills the space the Song left, and restoring the Song
+   is the only way to push it back.
+
+**How the layers connect. Decided.** The Silence caused the Schism: it
+manipulated each era into disowning the one before it, so that time stopped
+listening to itself and the Song could be muted. Reconnecting the eras is
+therefore both healing the Schism and fighting the Silence.
 
 This layering fits the combat vision: encounters are acts of listening and
 reconciliation rather than violence, so every Jam is a small act against the
@@ -111,6 +131,10 @@ synth), while that member's rhythm language — and therefore the player's hands
 stays the same. Character identity persists across eras; instrument timbre and
 presentation change.
 
+**Origin: an accidental band. Decided.** The members begin as strangers thrown
+together, for example by an encounter or by inheriting the tour bus, and become
+a band over the course of the story. The specific inciting event is open.
+
 Existing party members (personality and backstory not yet defined):
 
 - **Luthier Frett** — melodic string player, four-input rhythm language. Earlier
@@ -119,11 +143,12 @@ Existing party members (personality and backstory not yet defined):
 
 ## Open Questions
 
-- What event unlocks the tour bus's time travel?
-- Who or what silenced the Song of the Stars, and why? How does the Schism
-  across time relate to that act?
-- What is the Silence, physically and narratively?
-- How many planets, and which instrument families?
-- How do people travel between planets within an era?
-- Who are Luthier and Beatrice, and how did the band form?
+- What is the Silence, physically and narratively? Does it have a voice,
+  agents, or a face? Why does it want stillness?
+- How many Song fragments exist, and what does each unlock?
+- What inciting event throws the accidental band together? Where does the
+  magical tour bus come from?
+- Proper names for the four planets; whether Voice pairs with Keys.
+- How ordinary people travel between planets within an era.
+- Who are Luthier and Beatrice, and who else joins the band?
 - General name for wild musical creatures (shared with Combat System v1).
