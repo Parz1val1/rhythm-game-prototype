@@ -44,6 +44,14 @@ the same place. The band can travel between them, and major quests require
 acting across all three timelines — e.g. a change made in one era affects or
 unlocks something in another (Ocarina of Time-style cross-time puzzle design).
 
+**Era vibes. Decided (direction).**
+
+| Era | Visual and cultural vibe |
+|---|---|
+| **Acoustic** | Pastoral folk; handcrafted wood and natural materials. |
+| **Analog Electric** | 1960s–80s rock and roll; neon, tube amps, space-age retrofuturism. |
+| **Digital** | Sleek cyber aesthetic; holographic surfaces, EDM and rave culture. |
+
 **Order: linear and chronological. Decided.** Acoustic is the past, analog
 electric the middle, digital the future. **The band starts in the acoustic
 era**; the analog and digital eras are futures they discover.
@@ -96,6 +104,20 @@ Four planets × three eras gives **twelve world-states**. The exact pairing with
 the last two groupings (e.g. whether Voice stands with Keys) and the planets'
 proper names are open.
 
+## Wild Musical Creatures — Working
+
+Creatures combine real or mythical animals with instruments (see
+[Combat System v1](../combat/COMBAT_SPEC_V1.md#wild-musical-creatures)).
+
+**Across eras: a mix. Decided.** Some species persist and evolve with their era
+(e.g. the Drum Planet's xylophone-backed ankylosaurus could carry an amplified
+vibraphone in the analog era and a sampled or MIDI shell in the digital era);
+some go extinct; new ones appear. **Extinctions are potential Silence-related
+story hooks** and natural cross-time quest material (e.g. recovering a lost
+species' song from the past).
+
+The general name for these creatures remains open.
+
 ## Central Conflict — Decided (structure), Working (specifics)
 
 **Layered conflict, single root cause.**
@@ -115,6 +137,16 @@ proper names are open.
 manipulated each era into disowning the one before it, so that time stopped
 listening to itself and the Song could be muted. Reconnecting the eras is
 therefore both healing the Schism and fighting the Silence.
+
+**How the Silence manifests. Decided: both environment and agents.**
+
+- **Dead zones.** Spreading regions where sound does not carry: color drains,
+  creatures freeze mid-phrase, and the overworld arrangement drops out. The band
+  can push them back. This suits the audio-first design, since loss of music is
+  itself the threat cue.
+- **The Hushed (working name).** Beings the Silence works through: possessed or
+  muted musicians, silenced creatures, and era authorities who enforce disowning
+  the past. They serve as antagonists and bosses.
 
 This layering fits the combat vision: encounters are acts of listening and
 reconciliation rather than violence, so every Jam is a small act against the
@@ -143,8 +175,10 @@ Existing party members (personality and backstory not yet defined):
 
 ## Open Questions
 
-- What is the Silence, physically and narratively? Does it have a voice,
-  agents, or a face? Why does it want stillness?
+- Does the Silence itself have a voice or a face, and why does it want
+  stillness? Is "the Hushed" the right name for its agents?
+- How do dead zones and Hushed encounters interact with combat (e.g. can a
+  Jam restore a dead zone)?
 - How many Song fragments exist, and what does each unlock?
 - What inciting event throws the accidental band together? Where does the
   magical tour bus come from?

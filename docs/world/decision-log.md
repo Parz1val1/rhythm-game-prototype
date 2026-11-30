@@ -41,3 +41,12 @@ question context behind each decision.
 | What unlocks the tour bus's time travel? | **The first Song fragment.** Recovering or hearing a piece of the Song resonates with the bus and lets it "play" a different era. |
 | Why is the band touring at the start? | **Accidental band.** Strangers thrown together (e.g. by an encounter or inheriting the bus) who become a band over the story. |
 | How many instrument-family planets? | **Four, orchestral families:** Strings, Percussion, Winds/Brass, Keys/Voice — twelve world-states across three eras. |
+
+### Round 5
+
+| Question | Answer |
+|---|---|
+| How does the Silence physically show up? | **Both:** environmental dead zones that the band can push back, plus agents (working name "the Hushed": possessed musicians, muted creatures, era authorities) as antagonists and bosses. |
+| Do creatures change across a planet's eras? | **Mix.** Some species persist and evolve, some go extinct, new ones appear; extinctions can be Silence-related story hooks. |
+| Visual and cultural vibe of each era? | **Folk / Rock / Cyber.** Acoustic: pastoral folk, handcrafted wood. Analog: '60s–'80s rock, neon, tube amps, retrofuturism. Digital: sleek cyber, holographic, EDM/rave. |
+| General name for wild musical creatures? | **Still open.** (Candidates offered: Tunebeasts, Melodons, Resonants.) |
