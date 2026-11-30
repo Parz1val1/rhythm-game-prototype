@@ -163,15 +163,27 @@ synth), while that member's rhythm language — and therefore the player's hands
 stays the same. Character identity persists across eras; instrument timbre and
 presentation change.
 
-**Origin: an accidental band. Decided.** The members begin as strangers thrown
-together, for example by an encounter or by inheriting the tour bus, and become
-a band over the course of the story. The specific inciting event is open.
+**Origin: an accidental band, chosen by the bus. Decided.** The members begin
+as strangers. The magical tour bus is **semi-sentient** and deliberately picks
+up these specific people; *why* it chose them is a mystery revealed over the
+story. They become a band along the way.
 
-Existing party members (personality and backstory not yet defined):
+**Roster: four members, one per planet family. Decided.** Strings, Percussion,
+Winds/Brass, and Keys/Voice. Members are recruited on their home planets, so
+each planet arc doubles as a recruitment arc. Because the band starts in the
+acoustic era, all four members are presumably acoustic-era natives (implied,
+not yet confirmed).
 
-- **Luthier Frett** — melodic string player, four-input rhythm language. Earlier
-  art notes: rural traveler carrying a worn lute.
-- **Beatrice Styx** — percussionist, two-input rhythm language.
+| Member | Family | Rhythm language | Personality |
+|---|---|---|---|
+| **Luthier Frett** | Strings | Four-input melodic | **Charming showboat.** Confident and flashy, wants the spotlight, and must learn to listen. Earlier art notes: rural traveler carrying a worn lute. |
+| **Beatrice Styx** | Percussion | Two-input percussive | **Restless rebel.** Impatient and punk-spirited; hits hard, hates rules, and is first to embrace the analog era. |
+| *TBD* | Winds / Brass | TBD | TBD |
+| *TBD* | Keys / Voice | TBD | TBD |
+
+Thematic note: Luthier's arc (learning to listen) mirrors the combat vision of
+listening before answering, and Beatrice's eagerness for the next era puts a
+sympathetic face on the Schism's "reject what came before" instinct.
 
 ## Open Questions
 
@@ -180,9 +192,9 @@ Existing party members (personality and backstory not yet defined):
 - How do dead zones and Hushed encounters interact with combat (e.g. can a
   Jam restore a dead zone)?
 - How many Song fragments exist, and what does each unlock?
-- What inciting event throws the accidental band together? Where does the
-  magical tour bus come from?
+- Why did the bus choose these four people? Where did the bus come from?
+- Who are the Winds/Brass and Keys/Voice members?
 - Proper names for the four planets; whether Voice pairs with Keys.
 - How ordinary people travel between planets within an era.
-- Who are Luthier and Beatrice, and who else joins the band?
+- Backstories and pronouns for Luthier and Beatrice.
 - General name for wild musical creatures (shared with Combat System v1).

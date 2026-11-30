@@ -50,3 +50,12 @@ question context behind each decision.
 | Do creatures change across a planet's eras? | **Mix.** Some species persist and evolve, some go extinct, new ones appear; extinctions can be Silence-related story hooks. |
 | Visual and cultural vibe of each era? | **Folk / Rock / Cyber.** Acoustic: pastoral folk, handcrafted wood. Analog: '60s–'80s rock, neon, tube amps, retrofuturism. Digital: sleek cyber, holographic, EDM/rave. |
 | General name for wild musical creatures? | **Still open.** (Candidates offered: Tunebeasts, Melodons, Resonants.) |
+
+### Round 6
+
+| Question | Answer |
+|---|---|
+| What throws the band together, and where does the bus come from? | **The bus chose them.** The bus is semi-sentient and picks up these specific people for reasons revealed later. |
+| Luthier Frett's personality? | **Charming showboat.** Confident and flashy, wants the spotlight, must learn to listen. |
+| Beatrice Styx's personality? | **Restless rebel.** Impatient, punk-spirited, hits hard, hates rules, first to embrace the analog era. |
+| How large does the band get? | **Four, one per planet family**, each recruited on their home planet. |
