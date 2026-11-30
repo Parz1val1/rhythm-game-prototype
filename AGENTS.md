@@ -38,9 +38,12 @@ final diff review, stage only task-scoped files, commit them, push the current
 
 Open a ready-for-review pull request only when the requested scope is complete and
 required verification is green. Otherwise, open a draft and state what is failing,
-blocked, or intentionally incomplete. The pull request body must link the issue,
-use `Closes #N` only when fully complete, and report the implementation summary,
-exact verification results, documentation or guardrail changes, and deferred work.
+blocked, or intentionally incomplete. The pull request body must follow
+[`.github/pull_request_template.md`](.github/pull_request_template.md): link the
+issue, use `Closes #N` only when fully complete, and report the implementation
+summary, exact verification results, what was not verified, documentation or
+guardrail changes, and deferred work. For any change a player can see, hear, or
+feel, fill in **Try This** so the owner can playtest it directly.
 
 Leave the pull request unmerged for the user. Preserve unrelated working-tree
 changes, and do not force-push or rewrite shared history. If authentication or
@@ -58,10 +61,37 @@ report the blocker.
 - **Wwise integration, bank authoring, timing evidence, or dependency upgrades** → [spikes/wwise/README.md](spikes/wwise/README.md)
 - **Priorities or future work** → [docs/ROADMAP.md](docs/ROADMAP.md)
 - **Current medium/large implementation effort** → [plans/current.md](plans/current.md)
+- **Proposing any feature, mechanic, presentation, or scope change** → [docs/REJECTED_IDEAS.md](docs/REJECTED_IDEAS.md) first; record unrequested ideas in [docs/IDEAS.md](docs/IDEAS.md)
+- **Past traps in the areas a task touches** → [docs/LESSONS.md](docs/LESSONS.md)
 
 Files under `docs/superpowers/` and `docs/status/history/` are historical records,
 not current-state instructions. Use them only when a task targets that history or
 a current document links to a specific record as design evidence.
+
+## Working With the Owner
+
+The owner directs the design and judges results by playing; agents do the
+engineering.
+
+- **The owner decides** game feel and difficulty, timing windows and grade
+  thresholds, combat cadence and party order, resource rates and costs, visual,
+  audio, and arrangement direction, lore and character voice, and what enters or
+  leaves scope. Present options with trade-offs and ask. Do not settle these
+  silently, including small tuning changes made in passing.
+- **The agent decides** ordinary engineering: structure, naming, data layout, test
+  design, and refactors within the task. Do not ask about these.
+- **Build only what was asked.** Put unrequested features or improvements in
+  [docs/IDEAS.md](docs/IDEAS.md) instead of building them.
+- **Only the owner makes rules.** Add entries to `docs/REJECTED_IDEAS.md`,
+  `docs/LESSONS.md`, or invariants to this file only when the owner asks, in the
+  owner's words and scoped as narrowly as stated. Otherwise propose them in your
+  report.
+- **Report results first, in plain language** about what changed in the game rather
+  than which functions changed. Always state which tests ran and their results,
+  what you could not check, and when a problem did not reproduce. If it did not
+  reproduce, say so instead of guessing at a fix.
+- If this file conflicts with what the owner says now, the owner wins. Point out the
+  conflict so the file can be updated.
 
 ## Always-On Invariants and Gotchas
 
