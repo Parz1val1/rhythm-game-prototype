@@ -60,6 +60,7 @@ currently configured.
 - [AGENTS.md](AGENTS.md) — progressive context router for coding agents
 - [Domain context](CONTEXT.md) — canonical combat and rhythm vocabulary
 - [Product](docs/PRODUCT.md) — what is being built and current scope
+- [World bible](docs/world/WORLD.md) — setting, eras, story premise, and characters
 - [Architecture](docs/ARCHITECTURE.md) — current modules, data flow, and boundaries
 - [Decisions](docs/DECISIONS.md) — accepted technical choices and constraints
 - [Development](docs/DEVELOPMENT.md) — Godot setup, logging, testing, and local tooling

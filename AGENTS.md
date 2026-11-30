@@ -51,6 +51,7 @@ report the blocker.
 
 - **Combat mechanics, cadence, resources, or prototype questions** → [docs/combat/README.md](docs/combat/README.md)
 - **Domain vocabulary** → [CONTEXT.md](CONTEXT.md)
+- **Story, setting, world, characters, or tone** → [docs/world/WORLD.md](docs/world/WORLD.md)
 - **Non-combat product behavior or repository scope** → [docs/PRODUCT.md](docs/PRODUCT.md)
 - **System boundaries, data flow, or extension seams** → [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
 - **Established technical choices that a change may challenge** → [docs/DECISIONS.md](docs/DECISIONS.md)

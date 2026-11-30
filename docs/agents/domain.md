@@ -4,6 +4,7 @@ This is a single-context repository. Load its domain knowledge progressively:
 
 - Combat mechanics, cadence, resources, or prototype questions → [`docs/combat/README.md`](../combat/README.md)
 - Domain terms used by the task → [`CONTEXT.md`](../../CONTEXT.md)
+- Story, setting, world, characters, or tone → [`docs/world/WORLD.md`](../world/WORLD.md)
 - Non-combat player-facing behavior or repository scope → [`docs/PRODUCT.md`](../PRODUCT.md)
 - System boundaries, data flow, or seams → [`docs/ARCHITECTURE.md`](../ARCHITECTURE.md)
 - Established technical choices touched by the task → [`docs/DECISIONS.md`](../DECISIONS.md)
