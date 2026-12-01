@@ -17,8 +17,11 @@ Before editing repository files, run `git status --short --branch` in the primar
 repository checkout.
 
 For new implementation work, run `git fetch origin main`, then create and switch
-to `codex/<issue>-<slug>` from the refreshed `origin/main` in the primary
-repository checkout. Resume an existing task branch in that same checkout when
+to a task branch from the refreshed `origin/main` in the primary repository
+checkout. Any naming scheme is fine as long as the name makes the work clear, such
+as an issue number with a short description (`18-party-performances`). If the tool
+or environment assigns a branch name, use it and make the work clear in the commit
+messages and pull request title instead. Resume an existing task branch in that same checkout when
 appropriate. Do not create or use additional Git worktrees. Never implement
 directly on `main` or `master`.
 
@@ -34,7 +37,7 @@ workflow below or when the user explicitly requests those actions.
 For implementation tied to a GitHub issue, completion includes a remote pull
 request unless the user requests local-only work. After required verification and
 final diff review, stage only task-scoped files, commit them, push the current
-`codex/` branch, and open a pull request targeting `main`.
+task branch, and open a pull request targeting `main`.
 
 Open a ready-for-review pull request only when the requested scope is complete and
 required verification is green. Otherwise, open a draft and state what is failing,
