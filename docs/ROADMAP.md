@@ -115,4 +115,6 @@ Continue validating the smallest useful Skill/performance model:
 ## Design Backlog
 
 Enemy concepts that are not scheduled implementation work remain in
-[enemy-design-ideas.md](enemy-design-ideas.md).
+[enemy-design-ideas.md](enemy-design-ideas.md). Other unscheduled ideas wait in the
+[ideas inbox](IDEAS.md); ideas the owner has ruled out are in
+[REJECTED_IDEAS.md](REJECTED_IDEAS.md).
