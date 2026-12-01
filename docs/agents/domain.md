@@ -9,6 +9,8 @@ This is a single-context repository. Load its domain knowledge progressively:
 - Established technical choices touched by the task → [`docs/DECISIONS.md`](../DECISIONS.md)
 - Priorities → [`docs/ROADMAP.md`](../ROADMAP.md)
 - Active medium/large effort → [`plans/current.md`](../../plans/current.md)
+- Proposing a feature, mechanic, presentation, or scope change → [`docs/REJECTED_IDEAS.md`](../REJECTED_IDEAS.md), then [`docs/IDEAS.md`](../IDEAS.md)
+- Past traps in the areas a task touches → [`docs/LESSONS.md`](../LESSONS.md)
 
 This repository keeps lightweight ADR entries together in `docs/DECISIONS.md`
 rather than individual files under `docs/adr/`. Combat System v1 is authoritative
